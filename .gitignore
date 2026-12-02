@@ -1,0 +1,7 @@
+dist/
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+使用说明.txt
+修复记录.txt

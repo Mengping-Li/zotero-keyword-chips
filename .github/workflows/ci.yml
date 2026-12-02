@@ -1,0 +1,21 @@
+name: Test and build
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: '3.12'
+      - run: node --test tests/keywords.test.cjs
+      - run: python3 build.py
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: keyword-chips-build
+          path: dist/*

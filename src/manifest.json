@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "独立关键词列 · Keyword Chips",
+  "version": "0.4.1",
+  "description": "独立彩色关键词与发表来源列，支持编辑、关键词筛选和自定义颜色。",
+  "author": "Personal Research Tools",
+  "applications": {
+    "zotero": {
+      "id": "keyword-chips@personal-research.local",
+      "update_url": "https://keyword-chips.invalid/updates.json",
+      "strict_min_version": "10.0",
+      "strict_max_version": "10.0.*"
+    }
+  }
+}

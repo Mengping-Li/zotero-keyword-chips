@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660" role="img" aria-labelledby="title desc">
+<title id="title">关键词语义色系示意</title><desc id="desc">八个主题的示例关键词，同主题使用相近颜色。设计示意，并非真实文库截图。</desc>
+<rect width="1000" height="660" rx="20" fill="#fcfdfc"/>
+<g font-family="system-ui, -apple-system, sans-serif" fill="#263a35">
+<text x="36" y="54" font-size="26" font-weight="600">相关的关键词，相近的颜色</text>
+<text x="36" y="84" font-size="16" fill="#64746c">本地主题规则 · 柔和浅底深字 · 保留手动改色</text>
+<text x="36" y="132" font-size="17" font-weight="600">攻击与注入</text>
+<rect x="36" y="148" width="192" height="45" rx="8" fill="#e6e1ec" stroke="#d7cfe1"/><text x="50" y="177" font-size="18" fill="#484e54">提示注入</text>
+<rect x="240" y="148" width="192" height="45" rx="8" fill="#e7e3ed" stroke="#d8d1e2"/><text x="254" y="177" font-size="18" fill="#484e54">记忆污染</text>
+<text x="516" y="132" font-size="17" font-weight="600">隐私与授权</text>
+<rect x="516" y="148" width="192" height="45" rx="8" fill="#e0e9e2" stroke="#cbdacf"/><text x="530" y="177" font-size="18" fill="#3c5444">隐私保护</text>
+<rect x="720" y="148" width="192" height="45" rx="8" fill="#dae4dd" stroke="#c5d5ca"/><text x="734" y="177" font-size="18" fill="#3c5444">授权边界</text>
+<text x="36" y="257" font-size="17" font-weight="600">记忆与长程任务</text>
+<rect x="36" y="273" width="192" height="45" rx="8" fill="#dde5ed" stroke="#c9d6e2"/><text x="50" y="302" font-size="18" fill="#3d5355">长期记忆</text>
+<rect x="240" y="273" width="192" height="45" rx="8" fill="#dde5ed" stroke="#c9d6e2"/><text x="254" y="302" font-size="18" fill="#3d5355">记忆</text>
+<text x="516" y="257" font-size="17" font-weight="600">评测与审计</text>
+<rect x="516" y="273" width="192" height="45" rx="8" fill="#d9e5e4" stroke="#c4d7d5"/><text x="530" y="302" font-size="18" fill="#3b554c">安全评测</text>
+<rect x="720" y="273" width="192" height="45" rx="8" fill="#d9e5e4" stroke="#c4d7d5"/><text x="734" y="302" font-size="18" fill="#3b554c">轨迹分析</text>
+<text x="36" y="382" font-size="17" font-weight="600">行为与对齐</text>
+<rect x="36" y="398" width="192" height="45" rx="8" fill="#eee4e7" stroke="#e3d3d9"/><text x="50" y="427" font-size="18" fill="#504f4d">谄媚</text>
+<rect x="240" y="398" width="192" height="45" rx="8" fill="#f0e7ea" stroke="#e5d6db"/><text x="254" y="427" font-size="18" fill="#504f4d">隐藏行为</text>
+<text x="516" y="382" font-size="17" font-weight="600">工具与协作</text>
+<rect x="516" y="398" width="192" height="45" rx="8" fill="#efe7e4" stroke="#e4d6d1"/><text x="530" y="427" font-size="18" fill="#4f5044">工具调用</text>
+<rect x="720" y="398" width="192" height="45" rx="8" fill="#ede4e0" stroke="#e2d3cd"/><text x="734" y="427" font-size="18" fill="#4f5044">多智能体</text>
+<text x="36" y="507" font-size="17" font-weight="600">环境与交互</text>
+<rect x="36" y="523" width="192" height="45" rx="8" fill="#e3e8ea" stroke="#d0d9dd"/><text x="50" y="552" font-size="18" fill="#40534f">动态环境</text>
+<rect x="240" y="523" width="192" height="45" rx="8" fill="#dfe5e8" stroke="#ccd6da"/><text x="254" y="552" font-size="18" fill="#40534f">具身智能</text>
+<text x="516" y="507" font-size="17" font-weight="600">金融与专业应用</text>
+<rect x="516" y="523" width="192" height="45" rx="8" fill="#ede8de" stroke="#e1dac9"/><text x="530" y="552" font-size="18" fill="#4f5541">金融智能体</text>
+<rect x="720" y="523" width="192" height="45" rx="8" fill="#ece7dc" stroke="#e0d8c7"/><text x="734" y="552" font-size="18" fill="#4f5541">交易</text>
+<text x="36" y="635" font-size="14" fill="#64746c">未知词用中性灰；同义词共享默认色，手动配色优先。</text></g></svg>
